@@ -1,0 +1,24 @@
+{
+  "name": "reservavuelos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Karenn768/flight-reservation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Karenn768/flight-reservation/issues"
+  },
+  "homepage": "https://github.com/Karenn768/flight-reservation#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
